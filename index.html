@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Noo Garden</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f7f0;
+}
+
+header {
+    background: darkgreen;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+header h1 {
+    font-size: 50px;
+}
+
+nav {
+    background: orange;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+    font-weight: bold;
+}
+
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: #e4f0df;
+}
+
+.hero h2 {
+    color: darkgreen;
+    font-size: 35px;
+}
+
+button {
+    background: darkgreen;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.products {
+    text-align: center;
+    padding: 40px;
+}
+
+.card {
+    display: inline-block;
+    background: white;
+    padding: 25px;
+    margin: 15px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px #ccc;
+}
+
+.orange {
+    font-size: 100px;
+}
+
+.contact {
+    background: darkgreen;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Noor Garden 🍊</h1>
+<p>Fresh Orange From Kohistan</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#products">Orange</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+<h2>Welcome to Noor Garden</h2>
+<p>Fresh, Sweet and Natural Oranges</p>
+<button onclick="document.getElementById('products').scrollIntoView()">
+Explore Our Oranges
+</button>
+</section>
+
+<section id="about" class="products">
+<h2>About Our Orchard</h2>
+<p>We grow fresh and juicy Oranges in the beautiful mountains of Kohistan.</p>
+</section>
+
+<section class="products" id="products">
+<h2>Our Fresh Oranges</h2>
+
+<div class="card">
+<div class="orange">🍊</div>
+<h3>Fresh Oranges</h3>
+<p>Fresh from our orchard</p>
+</div>
+
+<div class="card">
+<div class="orange">🍊</div>
+<h3>Sweet Orange</h3>
+<p>Sweet and juicy fruit</p>
+</div>
+
+</section>
+
+<section class="contact" id="contact">
+<h2>Contact Us</h2>
+<p>Noor Garden , Kohistan</p>
+<p>Phone: 03477797602</p>
+</section>
+
+<footer>
+<p>© 2026 Noor Garden | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
